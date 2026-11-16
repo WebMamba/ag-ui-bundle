@@ -1,0 +1,47 @@
+{
+    "name": "webmamba/ag-ui-bundle",
+    "description": "Provides a tight integration of AG-UI into the Symfony full-stack framework: every Symfony AI agent speaks AG-UI, Twig components become generative UI, and a Stimulus client renders it.",
+    "type": "symfony-bundle",
+    "keywords": [
+        "ag-ui",
+        "symfony-ai",
+        "symfony-ux",
+        "bundle",
+        "agent",
+        "ai"
+    ],
+    "homepage": "https://github.com/WebMamba/ag-ui-php",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Matheo Daninos"
+        }
+    ],
+    "require": {
+        "php": ">=8.4",
+        "symfony/ai-bundle": "^1.0@beta",
+        "symfony/config": "^8.0",
+        "symfony/dependency-injection": "^8.0",
+        "symfony/http-foundation": "^8.0",
+        "symfony/http-kernel": "^8.0",
+        "symfony/routing": "^8.0",
+        "webmamba/ag-ui": "self.version",
+        "webmamba/ag-ui-symfony-ai-bridge": "self.version"
+    },
+    "suggest": {
+        "symfony/ux-twig-component": "To expose Twig components to the model with #[AsAgentComponent].",
+        "symfony/stimulus-bundle": "To use the ag-ui and ag-ui-activities Stimulus controllers with AssetMapper."
+    },
+    "autoload": {
+        "psr-4": {
+            "AgUi\\Bundle\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.1.x-dev"
+        }
+    }
+}
