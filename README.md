@@ -13,6 +13,10 @@ Installation
 composer require webmamba/ag-ui-bundle
 ```
 
+Symfony AI is in beta: Composer installs it only if your `composer.json` allows it,
+with `"minimum-stability": "beta"` or with each `symfony/ai-*` package it needs
+required as `^1.0@beta`, as when you installed Symfony AI.
+
 It brings [`webmamba/ag-ui`](https://github.com/WebMamba/ag-ui) (the protocol) and
 [`webmamba/ag-ui-symfony-ai-bridge`](https://github.com/WebMamba/ag-ui-symfony-ai-bridge).
 There is no configuration: every agent declared under `ai.agent` is ready to run over
@@ -180,5 +184,5 @@ Resources
 
  * [AG-UI protocol](https://docs.ag-ui.com)
  * [Glossary](https://github.com/WebMamba/ag-ui-php/blob/main/CONTEXT.md) and [design decisions](https://github.com/WebMamba/ag-ui-php/tree/main/docs/adr)
- * [Passage Agent](https://github.com/WebMamba/turbo-agent), a demo application
+ * [Passage Agent](https://github.com/WebMamba/demo-ag-ui), a demo application
  * [Report issues and send pull requests](https://github.com/WebMamba/ag-ui-php) in the main repository
